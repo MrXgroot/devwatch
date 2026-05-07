@@ -1,0 +1,33 @@
+{
+  "name": "devwatch",
+  "version": "1.0.0",
+  "description": "A professional file watcher and process runner for Node.js development",
+  "main": "lib/index.js",
+  "bin": {
+    "devwatch": "./bin/devwatch.js"
+  },
+  "scripts": {
+    "test": "node test/watcher.test.js"
+  },
+  "keywords": [
+    "watch",
+    "dev",
+    "reload",
+    "runner",
+    "nodemon-alternative"
+  ],
+  "author": "Sukesh Acharya",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "chokidar": "^3.6.0",
+    "chalk": "^4.1.2",
+    "minimist": "^1.2.8",
+    "dotenv": "^16.4.5"
+  },
+  "optionalDependencies": {
+    "node-notifier": "^10.0.1"
+  }
+}
