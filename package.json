@@ -1,10 +1,10 @@
 {
-  "name": "devwatch",
+  "name": "@mrxgroot/devwatch",
   "version": "1.0.0",
   "description": "A professional file watcher and process runner for Node.js development",
   "main": "lib/index.js",
   "bin": {
-    "devwatch": "./bin/devwatch.js"
+    "devwatch": "bin/devwatch.js"
   },
   "files": [
     "bin",
@@ -29,12 +29,12 @@
   "preferGlobal": true,
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/YOUR_USERNAME/devwatch.git"
+    "url": "git+https://github.com/MrXgroot/devwatch.git"
   },
   "bugs": {
-    "url": "https://github.com/YOUR_USERNAME/devwatch/issues"
+    "url": "https://github.com/MrXgroot/devwatch/issues"
   },
-  "homepage": "https://github.com/YOUR_USERNAME/devwatch#readme",
+  "homepage": "https://github.com/MrXgroot/devwatch#readme",
   "dependencies": {
     "chalk": "^4.1.2",
     "chokidar": "^3.6.0",
@@ -43,5 +43,8 @@
   },
   "optionalDependencies": {
     "node-notifier": "^10.0.1"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
