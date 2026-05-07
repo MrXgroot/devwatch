@@ -6,6 +6,11 @@
   "bin": {
     "devwatch": "./bin/devwatch.js"
   },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ],
   "scripts": {
     "test": "node test/watcher.test.js"
   },
@@ -21,11 +26,20 @@
   "engines": {
     "node": ">=16.0.0"
   },
+  "preferGlobal": true,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/devwatch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/devwatch/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/devwatch#readme",
   "dependencies": {
-    "chokidar": "^3.6.0",
     "chalk": "^4.1.2",
-    "minimist": "^1.2.8",
-    "dotenv": "^16.4.5"
+    "chokidar": "^3.6.0",
+    "dotenv": "^16.4.5",
+    "minimist": "^1.2.8"
   },
   "optionalDependencies": {
     "node-notifier": "^10.0.1"
